@@ -1,15 +1,17 @@
-# AI Resume Analzer
+# Resume Analyzer
 
-## About Project
-This is an AI Resume Builder project.
+## Project Overview
+Resume Analyzer is an AI-powered application that analyzes resumes and provides feedback to improve them.
 
 ## Features
-- Resume Generation
-- Easy to Use
-- Professional Resume Format
+- Resume Analysis
+- Skill Detection
+- Resume Feedback
+- User-Friendly Interface
 
 ## Technologies Used
 - Python
+- AI/ML
 - HTML
 - CSS
 
